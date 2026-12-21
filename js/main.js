@@ -1,8 +1,8 @@
 // Artwork filenames are centralized here. Add the supplied original files at these paths.
 const artwork = {
   emblem: "assets/images/wardogs-emblem.png",
-  hero: "assets/images/background.jpg",
-  banner: "assets/images/meddogs-2026-banner.jpg",
+  hero: "assets/images/background.png",
+  banner: "assets/images/meddogs-2026-banner.png",
   card: {
     title: "CHRISTMAS GREETING",
     category: "CRATE 01 — CHRISTMAS GREETING",

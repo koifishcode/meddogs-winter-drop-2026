@@ -9,13 +9,13 @@ The site intentionally does not generate or substitute faction artwork. Add the 
 | Path | Used for |
 | --- | --- |
 | `assets/images/wardogs-emblem.png` | Header, briefing and closing emblem |
-| `assets/images/background.jpg` | Arrival scene |
+| `assets/images/background.png` | Arrival scene |
 | `assets/images/christmas-card.png` | Crate 01 preview and download |
 | `assets/images/forum-signature.png` | Crate 02 preview and download |
 | `assets/images/phone-wallpaper-emblem.png` | Crate 03 preview and phone wallpaper option 1 — emblem artwork |
 | `assets/images/phone-wallpaper-winter-camp.png` | Phone wallpaper option 2 — winter-camp artwork |
 | `assets/images/desktop-wallpaper.png` | Crate 04 preview and desktop wallpaper download |
-| `assets/images/meddogs-2026-banner.jpg` | Final scene backdrop |
+| `assets/images/meddogs-2026-banner.png` | Final scene backdrop |
 
 Asset references are centralized in the artwork configuration at the top of `js/main.js`; change paths there if filenames change. Missing artwork is identified on the page, and unavailable crate artwork disables its download. The download links point to the original files without resizing or conversion.
 
