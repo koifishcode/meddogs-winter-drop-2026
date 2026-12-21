@@ -30,7 +30,7 @@ Open `index.html` directly in a modern browser, or serve this directory with any
 Clone the repository, then open its folder in VS Code:
 
 ```sh
-git clone https://github.com/bvandermaas/meddogs-winter-drop-2026.git
+git clone https://github.com/koifishcode/meddogs-winter-drop-2026.git
 cd meddogs-winter-drop-2026
 code .
 ```
