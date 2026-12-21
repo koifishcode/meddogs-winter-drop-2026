@@ -42,6 +42,6 @@ If the `code` command is not available, use **File → Open Folder** in VS Code 
 1. Push the contents of this directory to the repository's default branch.
 2. In the repository, open **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**, select the default branch and `/ (root)`, then save.
-4. Wait for the Pages deployment and open the published URL. Relative paths work for both user/organization sites and project sites.
+4. Each push to the selected branch triggers a Pages build. Check the **Actions** tab or Pages settings for deployment status, then open `https://koifishcode.github.io/meddogs-winter-drop-2026/`. Relative paths work for both user/organization sites and project sites.
 
 The `.nojekyll` file disables Jekyll processing. No secrets, environment variables, API keys, or server configuration are needed.
