@@ -98,9 +98,7 @@ h1, h2, h3, p { margin-top: 0; }
 .crate-index span { color: #85877f; padding: 0 4px; }
 .crate-info h3 { margin: 0 0 8px; font-family: var(--heading); font-size: 30px; font-weight: 400; letter-spacing: .045em; }
 .crate-info > p:not(.crate-index) { min-height: 51px; margin: 0 0 14px; color: #c2c0b9; font-size: 15px; line-height: 1.5; }
-.text-link { padding: 5px 0; border: 0; background: none; color: #eeeae1; font-family: var(--copy); font-size: 11px; letter-spacing: .14em; }
-.text-link span { padding-left: 8px; color: #c4473e; font-size: 16px; transition: padding .18s; }
-.text-link:hover span { padding-left: 14px; }
+.crate-open { width: 100%; cursor: pointer; }
 .section-tail { margin: 33px auto 0; color: #aaa9a1; text-align: center; font-family: var(--copy); font-size: 10px; letter-spacing: .13em; }
 .tail-divider { padding: 0 10px; color: #b83d35; }
 
